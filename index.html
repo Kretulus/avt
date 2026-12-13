@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistrzostwa Polski Operatorów ATV</title>
+<meta name="claude:search" content="Dwujęzyczna (PL/EN) strona wydarzenia: Otwarte Mistrzostwa Polski Operatorów ATV Straży i Podmiotów Wspierających, Kurów. Sekcje: start, o mistrzostwach, galeria, kontakt z formularzem. Ciemny, terenowy wygląd z pomarańczowym i niebieskim akcentem, jak strona zawodów quadów ratowniczych.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: dark forest-floor base, orange rescue accent, blue emergency-light highlight; wide hero, then stacked sections. */
+:root{
+  --bg:#f4f1ea; --surface:#ffffff; --ink:#1b211c; --muted:#59635b; --line:#d9d4c7;
+  --orange:#e8710a; --orange-ink:#ffffff; --blue:#1f5fd6; --deep:#16201a; --deep-ink:#f1eee6;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"Barlow",system-ui,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101611;--surface:#18211a;--ink:#ece9e0;--muted:#a3ada5;--line:#2b372d;--orange:#f28a24;--blue:#6b9cff;--deep:#0b100c}}
+:root[data-theme="dark"]{--bg:#101611;--surface:#18211a;--ink:#ece9e0;--muted:#a3ada5;--line:#2b372d;--orange:#f28a24;--blue:#6b9cff;--deep:#0b100c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.02em;line-height:1.02;margin:0;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- WERSJA PRÓBNA: usuń ten pasek (div.demo i jego styl), gdy strona będzie gotowa -->
+<style>.demo{background:#1f5fd6;color:#fff;text-align:center;font:600 14px/1.4 var(--body);padding:6px 12px}</style>
+<div class="demo">Wersja próbna / Draft version. Treści i zdjęcia zostaną uzupełnione. / Content and photos to be added.</div>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:var(--deep);color:var(--deep-ink);border-bottom:3px solid var(--orange)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1 var(--display);text-transform:uppercase;letter-spacing:.04em}
+.brand svg{width:38px;height:38px;flex:none}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{padding:8px 12px;text-decoration:none;font-weight:600;font-size:15px;border-radius:6px}
+.links a:hover{background:rgba(255,255,255,.1)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:6px;overflow:hidden}
+.lang button{background:none;border:0;color:inherit;font:600 13px var(--body);padding:7px 11px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--orange);color:#fff}
+@media (max-width:640px){.brand span{font-size:16px}.links{margin-left:0;width:100%;order:3}.lang{margin-left:auto}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#start" aria-label="Start">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#e8710a" stroke-width="4" stroke-dasharray="5 3"/><circle cx="20" cy="20" r="11" fill="#e8710a"/><text x="20" y="24" text-anchor="middle" font-family="Barlow Condensed,Arial" font-weight="800" font-size="11" fill="#fff">ATV</text></svg>
+      <span>OMP ATV</span>
+    </a>
+    <nav class="links" aria-label="Menu">
+      <a href="#start" data-pl="Start" data-en="Home">Start</a>
+      <a href="#o-nas" data-pl="O mistrzostwach" data-en="About">O mistrzostwach</a>
+      <a href="#galeria" data-pl="Galeria" data-en="Gallery">Galeria</a>
+      <a href="#kontakt" data-pl="Kontakt" data-en="Contact">Kontakt</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Język / Language">
+      <button type="button" data-set="pl" aria-pressed="true">PL</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--deep);color:var(--deep-ink);position:relative;overflow:hidden;padding:72px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(115deg,transparent 0 46px,rgba(232,113,10,.07) 46px 48px),
+  radial-gradient(60% 80% at 85% 20%,rgba(31,95,214,.35),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;font:700 14px var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.hero h1{font-size:clamp(40px,7vw,78px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.lead{font-size:20px;max-width:34em;margin:20px 0 28px;color:#d6d2c6}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;font:700 17px var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid var(--orange);cursor:pointer}
+.btn.primary{background:var(--orange);color:#fff}
+.btn.primary:hover{background:#ff8a1f}
+.btn.ghost{background:none;color:inherit}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.badge{justify-self:center;width:min(300px,70vw);aspect-ratio:1;position:relative}
+.badge svg{width:100%;height:100%}
+.beacon{position:absolute;top:8%;right:8%;width:16px;height:16px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 0 rgba(107,156,255,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 22px rgba(107,156,255,0)}100%{box-shadow:0 0 0 0 rgba(107,156,255,0)}}
+.facts{background:var(--surface);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.fact{padding:22px 16px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font:700 30px/1 var(--display);color:var(--orange);text-transform:uppercase}
+.fact span{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.badge{order:-1;width:150px;justify-self:start}.facts .wrap{grid-template-columns:1fr 1fr}.fact:nth-child(3){border-left:0;padding-left:0}.fact{border-top:1px solid var(--line)}.fact:nth-child(-n+2){border-top:0}}
+</style>
+<main id="start">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-pl="Kurów · Małopolska" data-en="Kurów · Poland">Kurów · Małopolska</span>
+      <h1 data-pl="Otwarte Mistrzostwa Polski <em>Operatorów ATV</em> Straży i Podmiotów Wspierających" data-en="Open Polish Championships of <em>ATV Operators</em> for Fire Services and Support Organisations">Otwarte Mistrzostwa Polski <em>Operatorów ATV</em> Straży i Podmiotów Wspierających</h1>
+      <p class="lead" data-pl="Najlepsze narzędzia stają się najlepsze… w rękach najlepszych operatorów." data-en="The best tools become the best… in the hands of the best operators.">Najlepsze narzędzia stają się najlepsze… w rękach najlepszych operatorów.</p>
+      <div class="btns">
+        <a class="btn primary" href="#kontakt" data-pl="Skontaktuj się" data-en="Get in touch">Skontaktuj się</a>
+        <a class="btn ghost" href="#galeria" data-pl="Zobacz galerię" data-en="See the gallery">Zobacz galerię</a>
+      </div>
+    </div>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 300 300">
+        <circle cx="150" cy="150" r="140" fill="#e8710a"/>
+        <circle cx="150" cy="150" r="140" fill="none" stroke="#16201a" stroke-width="10" stroke-dasharray="16 10" opacity=".55"/>
+        <circle cx="150" cy="150" r="104" fill="#f1eee6"/>
+        <circle cx="150" cy="150" r="64" fill="none" stroke="#16201a" stroke-width="22" stroke-dasharray="9 6"/>
+        <circle cx="150" cy="150" r="30" fill="#16201a"/>
+        <text x="150" y="160" text-anchor="middle" font-family="Barlow Condensed,Arial" font-weight="800" font-size="30" fill="#f28a24">ATV</text>
+      </svg>
+      <span class="beacon"></span>
+    </div>
+  </div>
+</section>
+<section class="facts" aria-label="Fakty">
+  <div class="wrap">
+    <div class="fact"><b>ATV</b><span data-pl="Quady w służbie ratownictwa" data-en="Quads serving rescue work">Quady w służbie ratownictwa</span></div>
+    <div class="fact"><b data-pl="Otwarte" data-en="Open">Otwarte</b><span data-pl="Dla straży i podmiotów wspierających" data-en="For fire services and support organisations">Dla straży i podmiotów wspierających</span></div>
+    <div class="fact"><b>2025</b><span data-pl="Edycja w Kurowie" data-en="Edition held in Kurów">Edycja w Kurowie</span></div>
+    <div class="fact"><b>1,2 tys.</b><span data-pl="Obserwujących na Facebooku" data-en="Followers on Facebook">Obserwujących na Facebooku</span></div>
+  </div>
+</section>
+
+<style>
+.sec{padding:76px 0}
+.sec h2{font-size:clamp(32px,5vw,52px);font-weight:800;margin-bottom:12px}
+.sec h2::after{content:"";display:block;width:64px;height:5px;background:var(--orange);margin-top:14px}
+.intro{max-width:44em;color:var(--muted);font-size:19px;margin:20px 0 40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:8px;padding:24px}
+.card:nth-child(2){border-top-color:var(--blue)}
+.card h3{font-size:26px;font-weight:700;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+@media (max-width:760px){.cards{grid-template-columns:1fr}.sec{padding:56px 0}}
+</style>
+<section class="sec" id="o-nas">
+  <div class="wrap">
+    <h2 data-pl="O mistrzostwach" data-en="About the championships">O mistrzostwach</h2>
+    <p class="intro" data-pl="Otwarte Mistrzostwa Polski Operatorów ATV to zawody dla operatorów quadów ze straży pożarnych i podmiotów wspierających ratownictwo. Sprawdzamy, jak sprzęt i ludzie radzą sobie w trudnym terenie, a uczestnicy wymieniają się doświadczeniem." data-en="The Open Polish Championships of ATV Operators are a competition for quad operators from fire services and organisations that support rescue work. We test how equipment and people cope in difficult terrain, and participants share their experience.">Otwarte Mistrzostwa Polski Operatorów ATV to zawody dla operatorów quadów ze straży pożarnych i podmiotów wspierających ratownictwo. Sprawdzamy, jak sprzęt i ludzie radzą sobie w trudnym terenie, a uczestnicy wymieniają się doświadczeniem.</p>
+    <div class="cards">
+      <article class="card"><h3 data-pl="Operatorzy" data-en="Operators">Operatorzy</h3><p data-pl="Liczy się umiejętność prowadzenia pojazdu w terenie, w którym zwykła droga się kończy." data-en="What counts is the skill of driving where the ordinary road ends.">Liczy się umiejętność prowadzenia pojazdu w terenie, w którym zwykła droga się kończy.</p></article>
+      <article class="card"><h3 data-pl="Sprzęt" data-en="Equipment">Sprzęt</h3><p data-pl="Quady wyposażone do akcji ratowniczych: sygnalizacja, wciągarki, nosze i zabudowy." data-en="Quads equipped for rescue operations: warning lights, winches, stretchers and bodies.">Quady wyposażone do akcji ratowniczych: sygnalizacja, wciągarki, nosze i zabudowy.</p></article>
+      <article class="card"><h3 data-pl="Współpraca" data-en="Cooperation">Współpraca</h3><p data-pl="Jednostki straży i podmioty wspierające spotykają się w jednym miejscu i uczą się od siebie." data-en="Fire units and support organisations meet in one place and learn from each other.">Jednostki straży i podmioty wspierające spotykają się w jednym miejscu i uczą się od siebie.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{background:var(--deep);color:var(--deep-ink)}
+.gal .intro{color:#b9c0b8}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{aspect-ratio:4/3;border-radius:8px;position:relative;overflow:hidden;background:
+  repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 12px,transparent 12px 24px),#223027;border:1px solid #33443a;display:flex;align-items:flex-end}
+.tile:nth-child(1),.tile:nth-child(6){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.tile figcaption{padding:10px 12px;font-size:13px;color:#b9c0b8;background:linear-gradient(transparent,rgba(0,0,0,.6));width:100%}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile .ph{position:absolute;top:10px;left:12px;font:700 12px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.fb{margin-top:28px}
+@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}.tile:nth-child(1),.tile:nth-child(6){grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+</style>
+<section class="sec gal" id="galeria">
+  <div class="wrap">
+    <h2 data-pl="Galeria" data-en="Gallery">Galeria</h2>
+    <p class="intro" data-pl="Zdjęcia z zawodów, treningów i wydarzeń towarzyszących. Najnowsze relacje znajdziesz na naszym profilu na Facebooku." data-en="Photos from the competition, training and side events. Find the latest coverage on our Facebook profile.">Zdjęcia z zawodów, treningów i wydarzeń towarzyszących. Najnowsze relacje znajdziesz na naszym profilu na Facebooku.</p>
+    <div class="grid">
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Quad ratowniczy w terenie leśnym" data-en="Rescue quad in forest terrain">Quad ratowniczy w terenie leśnym</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Podjazd na próbie terenowej" data-en="Hill climb at a terrain test">Podjazd na próbie terenowej</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Błoto, woda, kondycja" data-en="Mud, water, endurance">Błoto, woda, kondycja</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Załogi na starcie" data-en="Crews at the start">Załogi na starcie</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Wyposażenie quada ratowniczego" data-en="Rescue quad equipment">Wyposażenie quada ratowniczego</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Wspólne zdjęcie uczestników" data-en="Group photo of participants">Wspólne zdjęcie uczestników</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Wręczenie nagród" data-en="Awards ceremony">Wręczenie nagród</figcaption></figure>
+      <figure class="tile"><span class="ph" data-pl="Miejsce na zdjęcie" data-en="Photo placeholder">Miejsce na zdjęcie</span><figcaption data-pl="Straż i służby wspierające" data-en="Fire service and support units">Straż i służby wspierające</figcaption></figure>
+    </div>
+    <p class="fb"><a class="btn primary" href="https://www.facebook.com/profile.php?id=61575711341376" rel="noopener" data-pl="Więcej na Facebooku" data-en="More on Facebook">Więcej na Facebooku</a></p>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;margin-top:32px}
+.info{display:grid;gap:14px;align-content:start}
+.row{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.row i{width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font:700 14px var(--display);font-style:normal;letter-spacing:.04em}
+.row small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.row a{font-weight:600;text-decoration:none;word-break:break-word}
+.row a:hover{text-decoration:underline}
+form{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;display:grid;gap:14px;align-content:start}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:130px;resize:vertical}
+#out{display:none;background:var(--bg);border:1px dashed var(--orange);border-radius:6px;padding:14px;font-size:15px}
+#out pre{white-space:pre-wrap;word-break:break-word;margin:8px 0;font:inherit}
+#out .btn{font-size:15px;padding:9px 16px;color:var(--ink)}
+#out .btns{margin-top:8px}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="kontakt">
+  <div class="wrap">
+    <h2 data-pl="Kontakt" data-en="Contact">Kontakt</h2>
+    <p class="intro" data-pl="Pytania o zawody, udział drużyny lub współpracę? Napisz albo zadzwoń." data-en="Questions about the event, entering a team or cooperation? Write or call.">Pytania o zawody, udział drużyny lub współpracę? Napisz albo zadzwoń.</p>
+    <div class="contact">
+      <div class="info">
+        <div class="row"><i>TEL</i><div><small data-pl="Telefon" data-en="Phone">Telefon</small><a href="tel:+48606350596">606 350 596</a></div></div>
+        <div class="row"><i>WA</i><div><small>WhatsApp</small><a href="https://wa.me/48606350596" rel="noopener">+48 606 350 596</a></div></div>
+        <div class="row"><i>@</i><div><small>E-mail</small><a href="mailto:ospzawodyatv@gmail.com">ospzawodyatv@gmail.com</a></div></div>
+        <div class="row"><i>MAP</i><div><small data-pl="Adres" data-en="Address">Adres</small><a href="https://www.google.com/maps/search/?api=1&query=Kur%C3%B3w+192%2C+34-233" rel="noopener">Kurów 192, 34-233</a></div></div>
+        <div class="row"><i>FB</i><div><small>Facebook</small><a href="https://www.facebook.com/profile.php?id=61575711341376" rel="noopener" data-pl="Otwarte Mistrzostwa Polski Operatorów ATV" data-en="Open Polish ATV Operators Championships">Otwarte Mistrzostwa Polski Operatorów ATV</a></div></div>
+      </div>
+      <form id="f" novalidate>
+        <label for="n"><span data-pl="Imię i nazwisko lub nazwa jednostki" data-en="Name or unit name">Imię i nazwisko lub nazwa jednostki</span><input id="n" required autocomplete="name"></label>
+        <label for="e"><span data-pl="Twój e-mail lub telefon" data-en="Your email or phone">Twój e-mail lub telefon</span><input id="e" required autocomplete="email"></label>
+        <label for="m"><span data-pl="Wiadomość" data-en="Message">Wiadomość</span><textarea id="m" required></textarea></label>
+        <button class="btn primary" type="submit" data-pl="Przygotuj wiadomość" data-en="Prepare message">Przygotuj wiadomość</button>
+        <div id="out" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#b9c0b8;padding:28px 0;font-size:14px;border-top:3px solid var(--orange)}
+footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2025 Otwarte Mistrzostwa Polski Operatorów ATV Straży i Podmiotów Wspierających</span>
+    <span>Kurów 192, 34-233</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var lang="pl";
+  try{var s=localStorage.getItem("lang");if(s==="en"||s==="pl")lang=s;else if((navigator.language||"").slice(0,2)!=="pl")lang="en";}catch(e){}
+  var T={
+    pl:{need:"Uzupełnij wszystkie pola.",title:"Gotowa wiadomość. Wyślij ją na ospzawodyatv@gmail.com:",copy:"Kopiuj treść",copied:"Skopiowano",mail:"Otwórz w programie pocztowym",from:"Od",contact:"Kontakt",subj:"Wiadomość ze strony mistrzostw"},
+    en:{need:"Please fill in all fields.",title:"Your message is ready. Send it to ospzawodyatv@gmail.com:",copy:"Copy text",copied:"Copied",mail:"Open in email app",from:"From",contact:"Contact",subj:"Message from the championships website"}
+  };
+  function apply(){
+    document.documentElement.lang=lang;
+    document.querySelectorAll("[data-"+lang+"]").forEach(function(el){el.innerHTML=el.getAttribute("data-"+lang);});
+    document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.set===lang);});
+    document.title=lang==="pl"?"Mistrzostwa Polski Operatorów ATV":"Polish ATV Operators Championships";
+    document.getElementById("out").style.display="none";
+  }
+  document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){lang=b.dataset.set;try{localStorage.setItem("lang",lang);}catch(e){}apply();});});
+  document.getElementById("f").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var n=document.getElementById("n").value.trim(),e=document.getElementById("e").value.trim(),m=document.getElementById("m").value.trim(),out=document.getElementById("out"),t=T[lang];
+    out.style.display="block";
+    if(!n||!e||!m){out.textContent=t.need;return;}
+    var body=m+"\n\n"+t.from+": "+n+"\n"+t.contact+": "+e;
+    out.innerHTML="";
+    var p=document.createElement("strong");p.textContent=t.title;
+    var pre=document.createElement("pre");pre.textContent=body;
+    var box=document.createElement("div");box.className="btns";
+    var c=document.createElement("button");c.type="button";c.className="btn ghost";c.textContent=t.copy;
+    c.addEventListener("click",function(){try{navigator.clipboard.writeText(body).then(function(){c.textContent=t.copied;},function(){});}catch(x){}});
+    var a=document.createElement("a");a.className="btn ghost";a.textContent=t.mail;
+    a.href="mailto:ospzawodyatv@gmail.com?subject="+encodeURIComponent(t.subj)+"&body="+encodeURIComponent(body);
+    box.appendChild(c);box.appendChild(a);
+    out.appendChild(p);out.appendChild(pre);out.appendChild(box);
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
