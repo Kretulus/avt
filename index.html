@@ -215,6 +215,7 @@ textarea{min-height:130px;resize:vertical}
         <label for="n"><span data-pl="Imię i nazwisko lub nazwa jednostki" data-en="Name or unit name">Imię i nazwisko lub nazwa jednostki</span><input id="n" required autocomplete="name"></label>
         <label for="e"><span data-pl="Twój e-mail lub telefon" data-en="Your email or phone">Twój e-mail lub telefon</span><input id="e" required autocomplete="email"></label>
         <label for="m"><span data-pl="Wiadomość" data-en="Message">Wiadomość</span><textarea id="m" required></textarea></label>
+        <p class="fnote" style="margin:0;font-size:14px;color:var(--muted)"><span class="pl">Wysyłając wiadomość, zgadzasz się na jej przetworzenie w celu odpowiedzi. Szczegóły w <a href="#polityka-prywatnosci">polityce prywatności</a>.</span><span class="en">By sending a message you agree to its processing so we can reply. Details in the <a href="#polityka-prywatnosci">privacy policy</a>.</span></p>
         <button class="btn primary" type="submit" data-pl="Przygotuj wiadomość" data-en="Prepare message">Przygotuj wiadomość</button>
         <div id="out" aria-live="polite"></div>
       </form>
@@ -224,13 +225,127 @@ textarea{min-height:130px;resize:vertical}
 </main>
 
 <style>
+.legal{padding:56px 0 80px;display:none}
+.legal .wrap{max-width:760px}
+.legal h1{font-size:clamp(34px,5vw,52px);font-weight:800;margin-bottom:6px}
+.legal h2{font:700 24px/1.15 var(--display);text-transform:uppercase;letter-spacing:.03em;margin:32px 0 8px}
+.legal h2::after{display:none}
+.legal p,.legal li{color:var(--ink)}
+.legal ul{padding-left:22px}
+.legal .upd{color:var(--muted);font-size:14px;margin:0 0 24px}
+.legal .back{display:inline-block;margin-bottom:24px;font-weight:600}
+.legal .note{background:var(--surface);border-left:5px solid var(--orange);padding:12px 16px;border-radius:4px;font-size:15px}
+html[lang="pl"] .en,html[lang="en"] .pl{display:none}
+body.view-legal main{display:none}
+body.view-legal .legal.on{display:block}
+</style>
+
+<section class="legal" id="polityka-prywatnosci" aria-label="Polityka prywatności / Privacy policy">
+  <div class="wrap">
+    <a class="back" href="#start"><span class="pl">← Wróć na stronę</span><span class="en">← Back to the site</span></a>
+
+    <div class="pl">
+      <h1>Polityka prywatności</h1>
+      <p class="upd">Ostatnia aktualizacja: 13 grudnia 2026</p>
+      <h2>1. Administrator danych</h2>
+      <p>Administratorem danych osobowych jest organizator Otwartych Mistrzostw Polski Operatorów ATV Straży i Podmiotów Wspierających, Kurów 192, 34-233 [PEŁNA NAZWA ADMINISTRATORA DO UZUPEŁNIENIA]. Kontakt: <a href="mailto:ospzawodyatv@gmail.com">ospzawodyatv@gmail.com</a>, tel. 606 350 596.</p>
+      <h2>2. Jakie dane przetwarzamy i po co</h2>
+      <ul>
+        <li><strong>Kontakt z nami (e-mail, telefon, WhatsApp, formularz).</strong> Przetwarzamy dane, które nam podasz: imię i nazwisko lub nazwę jednostki, adres e-mail lub numer telefonu oraz treść wiadomości. Używamy ich, aby odpowiedzieć na Twoje pytanie. Podstawa: nasz prawnie uzasadniony interes, czyli obsługa korespondencji (art. 6 ust. 1 lit. f RODO), a gdy pytanie dotyczy udziału w zawodach, podjęcie działań przed zawarciem umowy (art. 6 ust. 1 lit. b RODO).</li>
+        <li><strong>Formularz na stronie.</strong> Strona nie wysyła formularza na żaden serwer. Przygotowuje tylko treść wiadomości, którą sam wysyłasz ze swojej poczty. Do nas trafia dopiero wysłany przez Ciebie e-mail.</li>
+        <li><strong>Dane techniczne.</strong> Gdy otwierasz stronę, Twoja przeglądarka łączy się z serwerem hostingu i z Google Fonts (pobieranie czcionek), które mogą zapisać m.in. adres IP i dane przeglądarki.</li>
+      </ul>
+      <h2>3. Okres przechowywania</h2>
+      <p>Korespondencję przechowujemy tak długo, jak trwa sprawa, a potem do czasu przedawnienia ewentualnych roszczeń, nie dłużej niż 3 lata od ostatniego kontaktu, chyba że przepisy wymagają dłuższego okresu.</p>
+      <h2>4. Odbiorcy danych</h2>
+      <p>Dane mogą być udostępniane dostawcom usług, z których korzystamy: poczty e-mail (Google), komunikatora WhatsApp (Meta), hostingu strony oraz Google Fonts. Nie sprzedajemy danych.</p>
+      <h2>5. Linki do innych serwisów</h2>
+      <p>Strona zawiera linki do Facebooka, WhatsAppa i Map Google. Po kliknięciu opuszczasz tę stronę, a dane przetwarzają wtedy te serwisy według własnych polityk prywatności.</p>
+      <h2>6. Twoje prawa</h2>
+      <p>Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz sprzeciwu wobec przetwarzania opartego na naszym prawnie uzasadnionym interesie. Napisz do nas na adres e-mail podany wyżej. Masz też prawo wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl).</p>
+      <h2>7. Dobrowolność podania danych</h2>
+      <p>Podanie danych jest dobrowolne, ale bez nich nie możemy odpowiedzieć na Twoją wiadomość.</p>
+      <h2>8. Zmiany</h2>
+      <p>Możemy zmieniać tę politykę. Aktualna wersja jest zawsze na tej stronie. Zobacz też <a href="#cookies">informację o plikach cookies</a>.</p>
+    </div>
+
+    <div class="en">
+      <h1>Privacy policy</h1>
+      <p class="upd">Last updated: 13 December 2026</p>
+      <h2>1. Data controller</h2>
+      <p>The controller of personal data is the organiser of the Open Polish Championships of ATV Operators for Fire Services and Support Organisations, Kurów 192, 34-233, Poland [FULL LEGAL NAME OF THE CONTROLLER TO BE ADDED]. Contact: <a href="mailto:ospzawodyatv@gmail.com">ospzawodyatv@gmail.com</a>, tel. +48 606 350 596.</p>
+      <h2>2. What data we process and why</h2>
+      <ul>
+        <li><strong>Contacting us (email, phone, WhatsApp, form).</strong> We process the data you give us: your name or unit name, email address or phone number, and the content of your message. We use it to answer your enquiry. Legal basis: our legitimate interest in handling correspondence (Art. 6(1)(f) GDPR) and, where you ask about taking part in the event, steps prior to entering into a contract (Art. 6(1)(b) GDPR).</li>
+        <li><strong>The form on this site.</strong> The site does not send the form to any server. It only prepares the message text, which you send yourself from your own email. We receive data only when you send that email.</li>
+        <li><strong>Technical data.</strong> When you open the site, your browser connects to the hosting server and to Google Fonts (to load fonts), which may record your IP address and browser details.</li>
+      </ul>
+      <h2>3. Retention</h2>
+      <p>We keep correspondence while the matter is open and then until possible claims expire, no longer than 3 years after the last contact, unless the law requires a longer period.</p>
+      <h2>4. Recipients</h2>
+      <p>Data may be shared with service providers we use: email (Google), messaging (WhatsApp, Meta), site hosting and Google Fonts. We do not sell data.</p>
+      <h2>5. Links to other services</h2>
+      <p>The site links to Facebook, WhatsApp and Google Maps. When you click, you leave this site and those services process data under their own privacy policies.</p>
+      <h2>6. Your rights</h2>
+      <p>You have the right to access, rectify and erase your data, to restrict or object to processing based on our legitimate interest, and to data portability. Write to us at the email address above. You may also lodge a complaint with the President of the Polish Personal Data Protection Office (uodo.gov.pl) or your local supervisory authority.</p>
+      <h2>7. Providing data</h2>
+      <p>Providing data is voluntary, but without it we cannot reply to your message.</p>
+      <h2>8. Changes</h2>
+      <p>We may update this policy. The current version is always on this page. See also the <a href="#cookies">cookies notice</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="legal" id="cookies" aria-label="Cookies">
+  <div class="wrap">
+    <a class="back" href="#start"><span class="pl">← Wróć na stronę</span><span class="en">← Back to the site</span></a>
+
+    <div class="pl">
+      <h1>Polityka cookies</h1>
+      <p class="upd">Ostatnia aktualizacja: 13 grudnia 2026</p>
+      <h2>Czym są cookies</h2>
+      <p>Cookies to małe pliki zapisywane w przeglądarce. Podobne działanie ma pamięć lokalna przeglądarki (localStorage).</p>
+      <h2>Z czego korzysta ta strona</h2>
+      <ul>
+        <li><strong>Brak cookies analitycznych i reklamowych.</strong> Strona nie śledzi odwiedzających, nie używa Google Analytics, Facebook Pixel ani reklam.</li>
+        <li><strong>Pamięć lokalna: wybór języka.</strong> Zapisujemy w Twojej przeglądarce jedną wartość (<code>lang</code>: pl lub en), aby zapamiętać wybrany język. Zostaje na Twoim urządzeniu i nie jest wysyłana do nas. To element niezbędny do działania wybranej przez Ciebie funkcji, dlatego nie wymaga zgody.</li>
+        <li><strong>Zasoby zewnętrzne.</strong> Czcionki ładujemy z Google Fonts. Google może przy tym otrzymać Twój adres IP. Linki do Facebooka, WhatsAppa i Map Google zaczynają działać dopiero po kliknięciu, a te serwisy mają własne zasady cookies.</li>
+      </ul>
+      <h2>Jak to wyłączyć</h2>
+      <p>Pamięć lokalną i cookies możesz usunąć lub zablokować w ustawieniach przeglądarki. Strona nadal będzie działać, tylko przy każdej wizycie wyświetli się w języku domyślnym.</p>
+      <h2>Kontakt</h2>
+      <p>Pytania: <a href="mailto:ospzawodyatv@gmail.com">ospzawodyatv@gmail.com</a>. Więcej o danych osobowych: <a href="#polityka-prywatnosci">polityka prywatności</a>.</p>
+    </div>
+
+    <div class="en">
+      <h1>Cookie policy</h1>
+      <p class="upd">Last updated: 13 December 2026</p>
+      <h2>What cookies are</h2>
+      <p>Cookies are small files stored in your browser. Browser local storage (localStorage) works in a similar way.</p>
+      <h2>What this site uses</h2>
+      <ul>
+        <li><strong>No analytics or advertising cookies.</strong> The site does not track visitors and does not use Google Analytics, Facebook Pixel or ads.</li>
+        <li><strong>Local storage: language choice.</strong> We save one value in your browser (<code>lang</code>: pl or en) to remember the language you picked. It stays on your device and is not sent to us. It is strictly needed for a feature you chose, so it needs no consent.</li>
+        <li><strong>External resources.</strong> Fonts load from Google Fonts, which may receive your IP address. Links to Facebook, WhatsApp and Google Maps only take effect when you click them, and those services have their own cookie rules.</li>
+      </ul>
+      <h2>How to turn it off</h2>
+      <p>You can delete or block local storage and cookies in your browser settings. The site will still work, but it will open in the default language on each visit.</p>
+      <h2>Contact</h2>
+      <p>Questions: <a href="mailto:ospzawodyatv@gmail.com">ospzawodyatv@gmail.com</a>. More on personal data: <a href="#polityka-prywatnosci">privacy policy</a>.</p>
+    </div>
+  </div>
+</section>
+
+
+<style>
 footer{background:var(--deep);color:#b9c0b8;padding:28px 0;font-size:14px;border-top:3px solid var(--orange)}
+.flinks a{color:#e9e5d8}
 footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 </style>
 <footer>
   <div class="wrap">
     <span>© 2025 Otwarte Mistrzostwa Polski Operatorów ATV Straży i Podmiotów Wspierających</span>
-    <span>Kurów 192, 34-233</span>
+    <span class="flinks"><a href="#polityka-prywatnosci" data-pl="Polityka prywatności" data-en="Privacy policy">Polityka prywatności</a> · <a href="#cookies">Cookies</a> · Kurów 192, 34-233</span>
   </div>
 </footer>
 
@@ -267,7 +382,14 @@ footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
     box.appendChild(c);box.appendChild(a);
     out.appendChild(p);out.appendChild(pre);out.appendChild(box);
   });
-  apply();
+  function route(){
+    var h=location.hash.slice(1),leg=h==="polityka-prywatnosci"||h==="cookies";
+    document.body.classList.toggle("view-legal",leg);
+    document.querySelectorAll(".legal").forEach(function(x){x.classList.toggle("on",leg&&x.id===h);});
+    if(leg){window.scrollTo(0,0);}
+  }
+  window.addEventListener("hashchange",route);
+  apply();route();
 })();
 </script>
 </body>
